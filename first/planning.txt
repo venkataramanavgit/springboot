@@ -1,0 +1,12 @@
+Blog application:
+---------
+1.Blog create
+2.Blog read
+3.Blog update
+4.Blog delete
+
+Blog class:
+---------
+title
+content
+date
